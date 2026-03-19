@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://aitokensupply.com/sitemap.xml
+
+# 爬虫指令
+Crawl-delay: 2
+
+# 搜索引擎优化
+User-agent: Googlebot
+Allow: /
+Disallow: /private/
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /private/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /private/
